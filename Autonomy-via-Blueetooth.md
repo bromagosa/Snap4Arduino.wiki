@@ -74,7 +74,7 @@ To which the module should respond with `OK57600`.
 
 ### Rewiring the Module
 
-Now that the module is set up, we need to rewire it so that it can act as a serial bridge for the board. Doing so is as simple as connecting the module's `TX` pin into pin `0` in the Arduino, and the module's `RX` pin into the Arduino's pin `1`.
+Now that the module is set up, we need to rewire it so that it can act as a serial bridge for the board. Doing so is as simple as connecting the module's `TX` pin into pin `0` in the Arduino, and the module's `RX` pin into the Arduino's `1`.
 
 ### Uploading StandardFirmata
 
