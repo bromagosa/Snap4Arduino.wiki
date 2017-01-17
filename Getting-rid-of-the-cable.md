@@ -12,7 +12,7 @@ Another option would be to use Snap4Arduino over WiFi. This method requires a mu
 
 ## Single board computer + command line version
 
-A third alternative is to use the [command line version](https://github.com/bromagosa/Snap4Arduino#embedded-command-line-version) of Snap4Arduino and interface with the board from a single board computer such as the Raspberry Pi, the BeagleBone or the Odroid. The advantage to the previous methods is that you do not need to configure any additional device and you do not need any electronics knowledge. However, you will need to have basic GNU/Linux skills to install and use this version. [[HOWTO: Autonomy via CLI|Autonomy-via-cli]]
+A third alternative is to use the [[command line version|Autonomy-via-cli]] of Snap4Arduino and interface with the board from a single board computer such as the Raspberry Pi, the BeagleBone or the Odroid. The advantage to the previous methods is that you do not need to configure any additional device and you do not need any electronics knowledge. However, you will need to have basic GNU/Linux skills to install and use this version. [[HOWTO: Autonomy via CLI|Autonomy-via-cli]]
 
 ## Linino
 
