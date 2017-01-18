@@ -31,12 +31,25 @@ Access the `Boards Manager` in the Arduino IDE by navigating to `Tools → Board
 
 Except, of course, that you should select the serial port where your board is attached.
 
-## Pushing the Wifi to Serial Sketch
+## Pushing the "Wifi to Serial" Sketch
 
-Download Ove Risberg's ![Wifi to Serial Sketch](http://snap4arduino.org/downloads/ESP8266%20Wifi%20to%20Serial%20Bridge.zip) and load it into the Arduino IDE. You can now push it to the module as if it was a regular Arduino board by either navigating to `Sketch → Upload`, clicking on the `Upload` button or pressing `Control+U`.
+Download Ove Risberg's [Wifi to Serial Sketch](http://snap4arduino.org/downloads/ESP8266%20Wifi%20to%20Serial%20Bridge.zip) and load it into the Arduino IDE. 
+
+**IMPORTANT**: You will need to modify the sketch to set the proper SSID and password for your wireless network in lines 44 and 45, as shown below:
+
+    String localSSID      = "YOUR_WIFI";
+    String Password       = "YOUR_PASSWORD";
+
+You can now push it to the module as if it was a regular Arduino board by either navigating to `Sketch → Upload`, clicking on the `Upload` button or pressing `Control+U`.
 
 After a bit, a text mode progress bar should show up in the lower section of the IDE. Wait for it to reach 100%, and you're done.
 
-# Configuring the Module
+# Checking the Configuration
 
-It's now time to connect the module to your own wireless network.
+**IMPORTANT**: First of all, disconnect both the bridge from the Arduino Reset pin and the ESP8266 GPIO2 pin to GND.
+
+In a web browser, go to the address `http://esp8266.local`. You should see something similar to:
+
+![Web UI](http://i.imgur.com/x8G4KTc.png)
+
+If so, you're ready to use the module!
