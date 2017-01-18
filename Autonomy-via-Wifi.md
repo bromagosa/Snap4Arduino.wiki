@@ -35,7 +35,7 @@ Except, of course, that you should select the serial port where your board is at
 
 Download Ove Risberg's ![Wifi to Serial Sketch](http://snap4arduino.org/downloads/ESP8266%20Wifi%20to%20Serial%20Bridge.zip) and load it into the Arduino IDE. You can now push it to the module as if it was a regular Arduino board by either navigating to `Sketch → Upload`, clicking on the `Upload` button or pressing `Control+U`.
 
-After a bit, a text mode progress bar should show up in the lower section of the IDE. Wait for it to tell you that the upload has been complete, and you're done.
+After a bit, a text mode progress bar should show up in the lower section of the IDE. Wait for it to reach 100%, and you're done.
 
 # Configuring the Module
 
