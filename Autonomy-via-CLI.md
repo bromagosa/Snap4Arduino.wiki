@@ -12,9 +12,9 @@ See this video for an example of a battery-powered Raspberry Pi running a Snap4A
 
 The command line version is available for download in [the official site](http://snap4arduino.org/#download) under the name **Embedded (Command Line)**.
 
-## Installation
+# Installation
 
-### GNU/Linux Desktop
+## GNU/Linux Desktop
 
 To install it in a regular desktop computer, just unzip the package and run the `./install.sh` utility as a superuser. In a Debian/Ubuntu system, you'd do so by running:
 
@@ -22,7 +22,7 @@ To install it in a regular desktop computer, just unzip the package and run the 
 sudo ./install.sh
 ```
 
-### Single-Board Computers (Debian/Ubuntu-based, Raspbian)
+## Single-Board Computers (Debian/Ubuntu-based, Raspbian)
 
 You need to satisfy a couple of dependencies. For starters, you are going to need NodeJS (**0.10.4x or higher**) and npm. Follow instructions from https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions.
 
@@ -34,7 +34,7 @@ You then need to install the Node.JS Firmata package, which you can do by runnin
 $ npm install firmata
 ```
 
-#### Optional Steps
+### Optional Steps
 
 If you want to have full Canvas support to be able to [stream your stage over HTTP](http://snap4arduino.org/#http):
 
@@ -50,7 +50,7 @@ If npm fails to install canvas, you may need to install its prerequisites. In De
 
 For other systems, please refer to https://github.com/Automattic/node-canvas#installation
 
-#### System-wide installation
+### System-wide installation
 
 **You do not need to install Snap4Arduino, you can just run the command line interpreter by running** `./snap.js`
 
@@ -60,7 +60,7 @@ To install the snap-interpreter in your system, just run the ``install.sh`` scri
 # ./install.sh
 ```
 
-## Usage
+# Usage
 
 ```
 snap.js yourProject.xml [--plain-snap] [--canvas] [--serve] [/path/to/serial]
