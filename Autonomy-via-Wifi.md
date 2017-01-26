@@ -1,3 +1,5 @@
+# **WARNING: UNFINISHED GUIDE**
+
 This guide shows how to use Snap4Arduino wirelessly by using an [ESP8266 module](https://en.wikipedia.org/wiki/ESP8266). We will need to program the module so that it acts as a bridge between Wifi and the Arduino serial port, so that Snap4Arduino can send and receive data without the need of a cable.
 
 The code that allows Snap4Arduino to work via wireless (including as the Wifi-serial bridge sketch) was contributed by [Ove Risberg](https://launchpad.net/~ove-risberg).
