@@ -25,6 +25,8 @@ Just follow the schematic below:
 
 ### Configuring the Arduino IDE
 
+Follow the instructions in [this README](https://github.com/esp8266/Arduino#installing-with-boards-manager) in order to get support for the ESP8266 into your Arduino IDE.
+
 Access the `Boards Manager` in the Arduino IDE by navigating to `Tools → Boards → Boards Manager`. Once there, find and install the `esp8266` package by the `ESP8266 Community`. You should now be able to select `Generic ESP8266 Module` from the `Tools → Board` Menu. You should keep the default options, that should look like this:
 
 ![Tools menu options](http://i.imgur.com/ECTBXvx.png)
@@ -39,6 +41,8 @@ Download Ove Risberg's [Wifi to Serial Sketch](http://snap4arduino.org/downloads
 
     String localSSID      = "YOUR_WIFI";
     String Password       = "YOUR_PASSWORD";
+
+Navigate to `Sketch → Include Library → Library Manager`. Find and install the `Websockets` library.
 
 You can now push it to the module as if it was a regular Arduino board by either navigating to `Sketch → Upload`, clicking on the `Upload` button or pressing `Control+U`.
 
