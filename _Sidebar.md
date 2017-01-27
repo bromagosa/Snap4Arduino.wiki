@@ -5,4 +5,5 @@
   * [[As a Command Line Application|Autonomy-via-CLI]]
   * [[On a Linino-powered board|linino]]
   * [[On an Android device|android]]
+* [[Firmata Modifications|Firmata-Modifications]]
 * [[Troubleshooting|Troubleshooting]]
