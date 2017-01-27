@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Actuators and Sensors|Actuators-and-Sensors]]
+* [[Sensors and Actuators|Sensors-and-Actuators]]
   * [[Firmata Modifications|Firmata-Modifications]]
 * [[Getting rid of the cable|Getting-rid-of-the-cable]]
   * [[Via Blueetooth|Autonomy-via-Blueetooth]]
