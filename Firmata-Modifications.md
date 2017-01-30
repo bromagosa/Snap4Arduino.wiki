@@ -32,7 +32,6 @@ For each device, there are several modifications that support it. We list them a
 ## Capacitive Sensors
 
 - [Edutec's Snap4ArduinoDev](https://github.com/edutec/Snap4ArduinoDev)
-- [Joan Guillén's SA5Firmata](https://github.com/jguille2/SA5/)
 
 ## DHT11 Humidity & Temperature Sensors
 
