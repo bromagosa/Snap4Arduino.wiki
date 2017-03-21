@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[Launch Parameters|Launch-Parameters]]
 * [[Sensors and Actuators|Sensors-and-Actuators]]
   * [[Firmata Modifications|Firmata-Modifications]]
 * [[Getting rid of the cable|Getting-rid-of-the-cable]]
