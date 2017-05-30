@@ -66,12 +66,12 @@ Support for steppers by default is in the way. In the meantime, you can use thes
 
 - [Joan Guillén's SA5Firmata](https://github.com/jguille2/SA5/)
 
-## Sending and Receiving Messages over Infrarred
+## Sending and Receiving Messages Over Infrared
 
 By using an IR receiver and, for example, a TV remote.
 
 - [Joan Guillén's SA5Firmata](https://github.com/jguille2/SA5/)
 
-## Using an Adafruit NeoPixel stripe
+## Using an Adafruit NeoPixel Strip
 
 - [Jay Hayes' NeoPixelFirmata](https://raw.githubusercontent.com/iamvery/artoo-neopixel/master/firmata/StandardFirmata-NeoPixel.ino) and our own [NeoPixel blocks library](http://snap4arduino.org/downloads/libraries/NeoPixel.xml)
