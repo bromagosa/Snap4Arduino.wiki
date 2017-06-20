@@ -15,13 +15,13 @@ The next step is to use the [Arduino IDE](http://www.arduino.org/downloads) to p
 ```
 #include <SoftwareSerial.h>
 
-SoftwareSerial BTSerial(10, 11); // RX | TX
+SoftwareSerial BTSerial(11, 10); // TX | RX
 
 void setup()
 {
   Serial.begin(9600);
   Serial.println("Enter AT commands:");
-  BTSerial.begin(38400);  // Bluetooth serial port data rate (change if needed)
+  BTSerial.begin(9600);  // Bluetooth serial port data rate (change if needed)
 }
 
 void loop()
