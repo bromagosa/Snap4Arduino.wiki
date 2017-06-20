@@ -15,7 +15,7 @@ The next step is to use the [Arduino IDE](http://www.arduino.org/downloads) to p
 ```
 #include <SoftwareSerial.h>
 
-SoftwareSerial BTSerial(11, 10); // TX | RX
+SoftwareSerial BTSerial(10, 11); // TX | RX
 
 void setup()
 {
