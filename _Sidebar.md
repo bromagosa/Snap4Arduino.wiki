@@ -6,6 +6,4 @@
   * [[Via Blueetooth|Autonomy-via-Blueetooth]]
   * [[Via Wifi|Autonomy-via-Wifi]]
   * [[As a Command Line Application|Autonomy-via-CLI]]
-  * [[On a Linino-powered board|linino]]
-  * [[On an Android device|android]]
 * [[Troubleshooting|Troubleshooting]]
