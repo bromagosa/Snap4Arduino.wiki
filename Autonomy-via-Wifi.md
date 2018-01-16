@@ -37,7 +37,7 @@ Except, of course, that you should select the serial port where your board is at
 
 ## Pushing the "Wifi to Serial" Sketch
 
-Download Ove Risberg's [Wifi to Serial Sketch](http://snap4arduino.org/downloads/ESP8266%20Wifi%20to%20Serial%20Bridge.zip) and load it into the Arduino IDE. 
+Download Ove Risberg's [Wifi to Serial Sketch](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/1fafb4c2f55efb7dda5991fdb11c9f3df1098747/src/libraries/arduino/Serial_Bridge_mDNS_websocket.ino) and load it into the Arduino IDE. 
 
 **IMPORTANT**: You will need to modify the sketch to set the proper SSID and password for your wireless network in lines 44 and 45, as shown below:
 
