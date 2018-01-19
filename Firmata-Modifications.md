@@ -72,10 +72,10 @@ By using an IR receiver and, for example, a TV remote.
 
 - [Joan Guillén's SA5Firmata](https://github.com/jguille2/SA5/)
 
-## Using an Adafruit NeoPixel Strip
+## Adafruit NeoPixel Strip
 
 - [Jay Hayes' NeoPixelFirmata](https://raw.githubusercontent.com/iamvery/artoo-neopixel/master/firmata/StandardFirmata-NeoPixel.ino) and our own [NeoPixel blocks library](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/NeoPixel.xml)
 
-## Controlling a Braccio robot arm
+## Tinkerkit Braccio Robot Arm
 
 - Our own [BraccioFirmata](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/arduino/BraccioFirmata/BraccioFirmata.ino) and [Braccio library](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/braccio.xml).
