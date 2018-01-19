@@ -78,4 +78,4 @@ By using an IR receiver and, for example, a TV remote.
 
 ## Controlling a Braccio robot arm
 
-- [Our own](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/arduino/BraccioFirmata/BraccioFirmata.ino) BraccioFirmata.
+- [Our own](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/arduino/BraccioFirmata/BraccioFirmata.ino) BraccioFirmata and [Braccio library](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/braccio.xml).
