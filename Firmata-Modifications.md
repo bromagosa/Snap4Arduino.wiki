@@ -74,4 +74,8 @@ By using an IR receiver and, for example, a TV remote.
 
 ## Using an Adafruit NeoPixel Strip
 
-- [Jay Hayes' NeoPixelFirmata](https://raw.githubusercontent.com/iamvery/artoo-neopixel/master/firmata/StandardFirmata-NeoPixel.ino) and our own [NeoPixel blocks library](http://snap4arduino.org/downloads/libraries/NeoPixel.xml)
+- [Jay Hayes' NeoPixelFirmata](https://raw.githubusercontent.com/iamvery/artoo-neopixel/master/firmata/StandardFirmata-NeoPixel.ino) and our own [NeoPixel blocks library](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/NeoPixel.xml)
+
+## Controlling a Braccio robot arm
+
+- [Our own](https://raw.githubusercontent.com/bromagosa/Snap4Arduino/master/src/libraries/arduino/BraccioFirmata/BraccioFirmata.ino) BraccioFirmata.
