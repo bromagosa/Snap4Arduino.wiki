@@ -1,22 +1,15 @@
-[Current version](https://github.com/bromagosa/Snap4Arduino/releases/tag/1.2.5) (**1.2.5** released on February 16, 2018) has two flavours: **desktop** version (the main and the most powerful one and available for GNU/Linux, MacOSX and Windows) and **web** version that you can run [online](https://snap4arduino.rocks/run) with any browser and that is also connectable to the boards in Chrome/Chromium with its [plugin](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.5/Snap4Arduino_web-chromium-plugin_1.2.5.crx).
+The [current version](https://github.com/bromagosa/Snap4Arduino/releases/tag/1.2.5) (**1.2.5** released on February 16, 2018) is provided in three different flavors: **desktop** (the main and the most powerful one and available for GNU/Linux, MacOSX and Windows), **web** (that you can run [online](https://snap4arduino.rocks/run) on Chrome/Chromium thanks to our [plugin](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.5/Snap4Arduino_web-chromium-plugin_1.2.5.crx)) and **Chromebook**, which has some limitations but is still supported because of the amount of Chromebook users in the USA.
 
-You can always get previous versions on [github releases](https://github.com/bromagosa/Snap4Arduino/releases)... and this may make sense to get **unsupported and experimental flavours**.
+You can always look for previous versions on [GitHub releases](https://github.com/bromagosa/Snap4Arduino/releases).
 
-## ChromeOS version
-This chrome app version, in the past 1.2.4 release, is available on [github](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.4/Snap4Arduino_web-chromeos_1.2.4.zip) and also in the [Chrome Web Store](https://chrome.google.com/webstore/detail/snap4arduino/ghipaghphhpfncbokoobcjlapbnceipg).
-You can install it dragging the _crx_ file to `chrome://apps` into Chrome/Chromium browser.
-
-This is now unsopported because it has too many limitations, and also you can run Snap4Arduino on Chromebooks using the _normal_ [web version](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.5/Snap4Arduino_web-chromium_1.2.5.zip).
-
-## Embedded version
-1.2.4 version is also available on [github](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.4/Snap4Arduino_embedded-cli_1.2.4.zip).
-It works in any GNU/Linux based machine, including embedded platforms and single board computers. Then, you can run it on new generation Arduino boards (Yun, Tian, Industrial 101...) and also on any kind of Gnu/Linux based single board computers (Raspberry Pi, BeagleBone...).
-Note that the most powerful single board computers can also run _normal_ [web version](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.5/Snap4Arduino_web-chromium_1.2.5.zip).
-More docs on [this section](https://github.com/bromagosa/Snap4Arduino/wiki/Autonomy-via-CLI) of this wiki.
+## Embedded
+The embedded version is also available on [GitHub](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.4/Snap4Arduino_embedded-cli_1.2.4.zip), but hasn't been updated since Snap4Arduino 1.2.4. This shouldn't pose any problems as most modifications after 1.2.4 have no implications in a GUI-less version.
+The embedded version works in any GNU/Linux based machine, including embedded platforms and single board computers. You can also run it on new generation Arduino boards (Yun, Tian, Industrial 101...) and also on any kind of Gnu/Linux based single board computers (Raspberry Pi, BeagleBone...).
+Note that the most powerful single board computers can also run the regular [web version](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.5/Snap4Arduino_web-chromium_1.2.5.zip).
+More documentation on [[this section|Autonomy-via-CLI]] of this wiki.
 
 ## Experimental Android version
-An experimental 1.2.3 android version was released and you can get it on [github](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.3/Snap4Arduino_mobile-android_1.2.3.zip).
-It was too many UI issues, but serial connection (by bluetooth, between phone and board) was running ok.
+An experimental 1.2.3 version for Android was released in 2017 but never updated afterwards because of the huge amount of work that keeping it up to date required and several UI issues that couldn't be fixed. You can still find the old version on [GitHub](https://github.com/bromagosa/Snap4Arduino/releases/download/1.2.3/Snap4Arduino_mobile-android_1.2.3.zip), but note that you will need to communicate with your board via Bluetooth. Check out [[this section|Autonomy-via-Bluetooth]] to read about Bluetooth communication.
 
 ## Windows XP
-Note that desktop Windows version is not supported XP since [1.1.6-beta-RC2](http://vps34736.ovh.net/snap4arduino/19-08-2016/Snap4Arduino-win32.zip)... but you can run **web** version using Chrome.
+Windows XP has been discontinued even by Microsoft. The latest version of Snap4Arduino that could run in it is [1.1.6-beta-RC2](http://vps34736.ovh.net/snap4arduino/19-08-2016/Snap4Arduino-win32.zip), but you can always run the **web** version using Chrome, while Chrome is still supported in XP.
