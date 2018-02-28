@@ -4,7 +4,7 @@
 * [[Sensors and Actuators|Sensors-and-Actuators]]
   * [[Firmata Modifications|Firmata-Modifications]]
 * [[Getting rid of the cable|Getting-rid-of-the-cable]]
-  * [[Via Blueetooth|Autonomy-via-Blueetooth]]
+  * [[Via Bluetooth|Autonomy-via-Bluetooth]]
   * [[Via Wifi|Autonomy-via-Wifi]]
   * [[As a Command Line Application|Autonomy-via-CLI]]
 * [[Troubleshooting|Troubleshooting]]
