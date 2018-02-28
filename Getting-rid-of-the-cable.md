@@ -4,7 +4,7 @@ However, there are at least five different ways to making your projects portable
 
 # Bluetooth
 
-Your first option is to use an HC-06 Bluetooth module to substitute the USB cable. These are cheap and reasonably easy to set up, you only need to configure each module once. [[HOWTO: Autonomy via Bluetooth|Autonomy-via-Blueetooth]]
+Your first option is to use an HC-06 Bluetooth module to substitute the USB cable. These are cheap and reasonably easy to set up, you only need to configure each module once. [[HOWTO: Autonomy via Bluetooth|Autonomy-via-Bluetooth]]
 
 # Wifi
 
