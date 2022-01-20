@@ -1,7 +1,11 @@
-The [current version](https://github.com/bromagosa/Snap4Arduino/releases/tag/7.0.4) (**7.0.4** released on January 8, 2022) is provided in three different flavors: **desktop** (the main and the most powerful one and available for GNU/Linux, MacOSX and Windows), **web** (that you can run [online](https://snap4arduino.rocks/run) on Chrome/Chromium thanks to our [plugin](https://github.com/bromagosa/Snap4Arduino/releases/download/7.0.4/Snap4Arduino_web_connector_crx_7.0.zip)).
-On **Chromebooks**, install [**Snap4Ardino connector** directly from the Web Store](https://chrome.google.com/webstore/detail/snap4arduino-connector/fhmkennllhhclkcjcdaegceilcefedle) and go to [https://snap4arduino.rocks/run](https://snap4arduino.rocks/run).
+[Current version](https://github.com/bromagosa/Snap4Arduino/releases/tag/7.0.4) (**7.0.4** released on January 8, 2022) is provided in two different flavors:
+  - **Desktop** (the main and the most powerful one and available for GNU/Linux, MacOSX and Windows)
+  and
+  - **Web** (that you can run [online](https://snap4arduino.rocks/run) on Chrome/Chromium thanks to our [plugin](https://github.com/bromagosa/Snap4Arduino/releases/download/7.0.4/Snap4Arduino_web_connector_crx_7.0.zip)).
 
-Online version can be installed (as web apps using the browser option for this) and then, you can run **Snap4Arduino** offline, with all its content (examples, libraries...)
+On **Chromebooks**, you can install [**Snap4Ardino connector** directly from the Web Store](https://chrome.google.com/webstore/detail/snap4arduino-connector/fhmkennllhhclkcjcdaegceilcefedle) and go to [https://snap4arduino.rocks/run](https://snap4arduino.rocks/run).
+
+Web version can be installed (as web apps using the browser option for this) and then, you can run **Snap4Arduino** offline, with all its content (examples, libraries...)
 
 You can always look for previous versions on [GitHub releases](https://github.com/bromagosa/Snap4Arduino/releases).
 
